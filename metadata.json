@@ -1,0 +1,8 @@
+{
+  "name": "DocuMind RAG Chatbot",
+  "description": "A sophisticated AI Document Q&A system that allows users to upload documents and perform RAG-based queries using a backend API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
